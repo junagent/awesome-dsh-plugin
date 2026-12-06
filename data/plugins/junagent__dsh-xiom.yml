@@ -2,6 +2,7 @@ url: https://github.com/junagent/dsh-xiom
 name: junagent/dsh-xiom
 category: tools
 description:
-  en: Two read-only tools that report a local XIOM gateway health and the model catalog it keeps on disk, so the agent can tell a cooling channel from a wrong model name.
-  zh: 两个只读工具，报告本机 XIOM 网关的健康状态和它写在磁盘上的模型目录，让 agent 分得清渠道熔断和模型名写错。
+  en: Two read-only tools that report a local XIOM gateway health and the model catalog it keeps on disk, plus a CLI that turns that catalog into a DSH provider block.
+  zh: 两个只读工具，报告本机 XIOM 网关的健康状态和它写在磁盘上的模型目录；另带一个 CLI，把这份目录变成 DSH 的 provider 配置块。
 icon: https://raw.githubusercontent.com/junagent/dsh-xiom/main/icon.png
+tarball: https://github.com/junagent/dsh-xiom/releases/download/v1.1.0/dsh-xiom-1.1.0.tgz
